@@ -1,7 +1,8 @@
 Desarrolladores:
 Flores Acosta Angel Fabricio-U22239593
-.
+Almonte Flores Olenka Nahomi U22328320
+>>>>>>> origin/Olenka
 Imanol Alonso Léon Cordova u22217661
 Cisneros Romero Valeria Thaís U21237649
-.
+
 
